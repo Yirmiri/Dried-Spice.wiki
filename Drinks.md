@@ -57,4 +57,21 @@
 * Can be crafted from **Cup of Chocolate Milk, Sugar, Pepper**.
 * When consumed grants fire skin for 2:30.
 
+## Coffee
+* Can be crafted from **Cup of Water, Coffee Beans, Milk Bucket**.
+* When consumed grants speed III and -4dmg for 2:30.
+* [Trivia] Fit for a Queen is a reference to Yirmiri... yk cuz I have a small crown and love coffee... yeah...
+
+## Dark Coffee
+* Can be crafted from **Cup of Water, Coffee Beans x2, Milk Bucket**.
+* When consumed grants haste III and -4dmg for 2:30.
+
+## Spicy Coffee
+* Can be crafted from **Cup of Water, Coffee Beans, Soul Pepper, Milk Bucket**.
+* When consumed grants pyromaniac for 1:00 and speed for 2:30.
+
+## Fudge Sundae
+* Can be crafted from **??? ?? ?????, ???? ??????, ????? ?????, ?????, ??????? ????????**.
+* When consumed grants ???????? for ?:??.
+
 Page last updated: **4/13/24**
