@@ -1,5 +1,4 @@
 ## Repositories
-
 ```
 repositories {
     maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
@@ -8,7 +7,6 @@ repositories {
     maven { url = "https://maven.blamejared.com/" }
 }
 ```
-
 ## Dependencies for ForgeGradle
 
 dependencies {
