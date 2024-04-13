@@ -1,3 +1,5 @@
+## Home Page(https://github.com/Yirmiri/Dried-Spice/wiki)
+
 ## Stoves
 * Stoves are a decorative block that are used to heat up tea kettles.
 * When Excessive Building is installed a soul variant can be crafted from soul magma.
