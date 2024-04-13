@@ -1,3 +1,5 @@
+## [Home Page](https://github.com/Yirmiri/Dried-Spice/wiki)
+
 ## Tea Leaves
 * Can be obtained from mining azalea (20% chance) and flowering azalea leaves (10% chance)
 * Can be put onto campfires to create dried tea leaves
